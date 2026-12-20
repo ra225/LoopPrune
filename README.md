@@ -5,6 +5,8 @@
 [![Python 3.10](https://img.shields.io/badge/Python-3.10-blue.svg)](https://www.python.org/)
 [![PyTorch 2.1+](https://img.shields.io/badge/PyTorch-2.1%2B-ee4c2c.svg)](https://pytorch.org/)
 
+**LoopPrune** (*NeurIPS 2026*).
+
 ## Overview
 
 Conventional structured pruning methods treat Large Language Models (LLMs) as static sequential execution graphs—removing a layer permanently sacrifices both its parameters and a non-linear reasoning step. **LoopPrune** breaks this coupling through **Depth-Parameter Decoupling**, reframing compression as a dynamic execution path optimization problem:
